@@ -34,7 +34,7 @@
       font-family: var(--font-body);
       background: var(--bg);
       color: var(--text);
-      line-height: 1.6;
+      line-height: 1.55;
       letter-spacing: -0.005em;
       padding-bottom: 64px;
       -webkit-font-smoothing: antialiased;
@@ -44,14 +44,13 @@
       font-family: var(--font-display);
     }
 
-    /* Soft, High-Contrast Top Header */
     header {
       background: linear-gradient(135deg, #e8f1f5 0%, #f3f7fa 55%, #e6f4f1 100%);
       color: var(--navy);
-      padding: 34px 24px 36px;
+      padding: 32px 24px 34px;
       border-bottom: 1px solid #d5e2ea;
     }
-    .container { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
     .header-top {
       display: flex;
       justify-content: space-between;
@@ -64,16 +63,16 @@
       background: var(--teal-soft);
       border: 1px solid #99f6e4;
       color: var(--teal-dark);
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 700;
       letter-spacing: 0.04em;
       text-transform: uppercase;
-      padding: 5px 12px;
+      padding: 4px 12px;
       border-radius: 999px;
       margin-bottom: 10px;
     }
     h1 {
-      font-size: 29px;
+      font-size: 28px;
       font-weight: 800;
       letter-spacing: -0.025em;
       color: var(--navy);
@@ -81,16 +80,16 @@
     }
     .subtitle {
       color: #475569;
-      font-size: 15px;
-      max-width: 720px;
+      font-size: 14.5px;
+      max-width: 680px;
     }
     .meta-strip {
-      margin-top: 14px;
+      margin-top: 12px;
       font-size: 13px;
       color: #526075;
       display: flex;
       flex-wrap: wrap;
-      gap: 18px;
+      gap: 16px;
     }
     .btn-reset {
       background: var(--teal-dark);
@@ -102,18 +101,17 @@
       font-size: 13px;
       cursor: pointer;
       transition: all 0.15s ease;
-      box-shadow: 0 3px 10px rgba(15, 118, 110, 0.22);
+      box-shadow: 0 3px 10px rgba(15, 118, 110, 0.2);
     }
     .btn-reset:hover { background: var(--teal); border-color: var(--teal); }
 
-    /* Live Export Label / Summary Panel */
     .summary-wrapper { margin-top: -18px; position: relative; z-index: 10; }
     .summary-card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-top: 4px solid var(--teal);
       border-radius: 14px;
-      padding: 20px 24px;
+      padding: 18px 22px;
       box-shadow: 0 10px 26px rgba(22, 34, 53, 0.07);
     }
     .summary-header {
@@ -122,45 +120,44 @@
       align-items: center;
       flex-wrap: wrap;
       gap: 8px;
-      padding-bottom: 14px;
-      margin-bottom: 16px;
+      padding-bottom: 12px;
+      margin-bottom: 14px;
       border-bottom: 1px dashed var(--border);
     }
     .summary-title {
       font-family: var(--font-display);
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.04em;
       color: var(--teal-dark);
     }
-    .summary-product { font-size: 13.5px; color: var(--muted); font-weight: 500; }
+    .summary-product { font-size: 13px; color: var(--muted); font-weight: 500; }
     .kpi-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-      gap: 14px;
+      grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+      gap: 12px;
     }
     .kpi-box {
       background: var(--surface-alt);
       border: 1px solid var(--border);
       border-radius: 11px;
-      padding: 12px 14px;
+      padding: 11px 13px;
     }
     .kpi-label {
-      font-size: 11.5px;
+      font-size: 11px;
       font-weight: 700;
       text-transform: uppercase;
       color: var(--muted);
       letter-spacing: 0.03em;
     }
-    .kpi-val { font-size: 20px; font-weight: 800; color: var(--navy); margin-top: 3px; }
-    .kpi-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .kpi-val { font-size: 19px; font-weight: 800; color: var(--navy); margin-top: 2px; }
+    .kpi-sub { font-size: 11.5px; color: var(--muted); margin-top: 2px; }
     .val-teal { color: var(--teal-dark); }
     .val-blue { color: var(--blue); }
     .val-amber { color: var(--amber); }
     .val-red { color: var(--red); }
 
-    /* Sticky Step Nav */
     .step-nav {
       position: sticky;
       top: 0;
@@ -168,21 +165,20 @@
       background: rgba(244, 247, 249, 0.94);
       backdrop-filter: blur(8px);
       border-bottom: 1px solid var(--border);
-      margin: 18px 0 24px;
+      margin: 16px 0 22px;
       padding: 10px 0;
     }
     .step-nav-inner {
       display: flex;
       gap: 8px;
       overflow-x: auto;
-      padding-bottom: 2px;
     }
     .step-pill {
       text-decoration: none;
       background: var(--surface);
       color: var(--navy-mid);
       border: 1px solid var(--border);
-      padding: 7px 14px;
+      padding: 6px 14px;
       border-radius: 999px;
       font-size: 12.5px;
       font-weight: 700;
@@ -191,49 +187,47 @@
     }
     .step-pill:hover { border-color: var(--teal); color: var(--teal-dark); background: #f0fdfa; }
 
-    /* Step Cards */
     section.step-card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 14px;
-      padding: 26px;
-      margin-bottom: 24px;
+      padding: 24px;
+      margin-bottom: 22px;
       box-shadow: var(--shadow);
-      scroll-margin-top: 64px;
+      scroll-margin-top: 62px;
     }
     .step-tag {
       font-family: var(--font-display);
-      font-size: 11.5px;
+      font-size: 11px;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.05em;
       color: var(--teal-dark);
-      margin-bottom: 4px;
+      margin-bottom: 3px;
     }
-    h2 { font-size: 21px; font-weight: 800; color: var(--navy); margin-bottom: 6px; letter-spacing: -0.02em; }
-    .step-desc { font-size: 14.5px; color: var(--muted); margin-bottom: 20px; }
+    h2 { font-size: 20px; font-weight: 800; color: var(--navy); margin-bottom: 4px; letter-spacing: -0.02em; }
+    .step-desc { font-size: 14px; color: var(--muted); margin-bottom: 18px; }
 
-    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
     @media (max-width: 820px) { .grid-2 { grid-template-columns: 1fr; } }
 
     .panel {
       background: var(--surface-alt);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 18px;
+      padding: 16px 18px;
     }
-    .panel h3 { font-size: 15.5px; font-weight: 700; color: var(--navy); margin-bottom: 12px; }
+    .panel h3 { font-size: 15px; font-weight: 700; color: var(--navy); margin-bottom: 12px; }
 
-    /* HS Ladder — Crisp High-Contrast Pills */
     .hs-row {
       display: flex;
       align-items: center;
-      gap: 12px;
-      padding: 9px 12px;
+      gap: 10px;
+      padding: 8px 11px;
       background: #fff;
       border: 1px solid var(--border);
-      border-radius: 9px;
-      margin-bottom: 8px;
+      border-radius: 8px;
+      margin-bottom: 7px;
       font-size: 13.5px;
     }
     .hs-code {
@@ -242,23 +236,25 @@
       background: #e2e8f0;
       color: #0f172a;
       border: 1px solid #cbd5e1;
-      padding: 3px 8px;
+      padding: 2px 8px;
       border-radius: 6px;
-      min-width: 86px;
+      min-width: 84px;
       text-align: center;
     }
     .hs-row.highlight { border-color: var(--teal); background: #f0fdfa; }
     .hs-row.highlight .hs-code { background: var(--teal-dark); color: #ffffff; border-color: var(--teal-dark); }
 
-    /* Sliders & Inputs */
-    .control-group { margin-bottom: 15px; }
+    .spec-list { padding-left: 18px; font-size: 13.5px; color: var(--text); }
+    .spec-list li { margin-bottom: 8px; }
+
+    .control-group { margin-bottom: 14px; }
     .control-header {
       display: flex;
       justify-content: space-between;
       align-items: center;
       font-size: 13.5px;
       font-weight: 600;
-      margin-bottom: 6px;
+      margin-bottom: 5px;
     }
     .control-input-row { display: flex; align-items: center; gap: 12px; }
     input[type="range"] {
@@ -269,8 +265,8 @@
     }
     input[type="number"] {
       font-family: var(--font-display);
-      width: 94px;
-      padding: 6px 9px;
+      width: 92px;
+      padding: 5px 8px;
       border: 1px solid #cbd5e1;
       border-radius: 8px;
       font-weight: 700;
@@ -279,29 +275,27 @@
       color: var(--navy);
     }
 
-    /* Tables */
     table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
-    th, td { padding: 9px 10px; border-bottom: 1px solid var(--border); text-align: left; }
+    th, td { padding: 8px 10px; border-bottom: 1px solid var(--border); text-align: left; }
     th {
       font-family: var(--font-display);
       background: #eef2f6;
       font-weight: 700;
       color: var(--navy-mid);
-      font-size: 11.5px;
+      font-size: 11px;
       text-transform: uppercase;
       letter-spacing: 0.03em;
     }
     td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
     tr.winner-row { background: #f0fdfa; font-weight: 700; }
 
-    /* Preset Pills — High-Contrast Teal Active State */
     .preset-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
     .btn-preset {
       font-family: var(--font-display);
       background: #ffffff;
       border: 1px solid #cbd5e1;
       color: var(--navy);
-      padding: 7px 14px;
+      padding: 6px 13px;
       border-radius: 8px;
       font-size: 12.5px;
       font-weight: 700;
@@ -317,14 +311,13 @@
       background: var(--teal-dark);
       color: #ffffff;
       border-color: var(--teal-dark);
-      box-shadow: 0 2px 8px rgba(15, 118, 110, 0.22);
+      box-shadow: 0 2px 8px rgba(15, 118, 110, 0.2);
     }
 
-    /* Callout & Bars */
     .callout {
       margin-top: 12px;
-      padding: 12px 14px;
-      border-radius: 10px;
+      padding: 11px 14px;
+      border-radius: 9px;
       background: #eff6ff;
       border-left: 4px solid var(--blue);
       font-size: 13.5px;
@@ -334,24 +327,23 @@
 
     .bar-track {
       width: 100%;
-      height: 10px;
+      height: 9px;
       background: #e2e8f0;
       border-radius: 999px;
       overflow: hidden;
-      margin-top: 6px;
+      margin-top: 5px;
     }
     .bar-fill { height: 100%; background: var(--teal); transition: width 0.2s ease; }
 
-    /* Checklist */
     .check-item {
       display: flex;
       align-items: flex-start;
       gap: 10px;
-      padding: 9px 12px;
+      padding: 8px 11px;
       background: #fff;
       border: 1px solid var(--border);
-      border-radius: 9px;
-      margin-bottom: 8px;
+      border-radius: 8px;
+      margin-bottom: 7px;
       cursor: pointer;
       font-size: 13.5px;
     }
@@ -365,9 +357,9 @@
 
     footer {
       text-align: center;
-      font-size: 13px;
+      font-size: 12.5px;
       color: var(--muted);
-      margin-top: 28px;
+      margin-top: 24px;
     }
   </style>
 </head>
@@ -377,18 +369,18 @@
   <div class="container">
     <div class="header-top">
       <div>
-        <span class="badge">Trade Analytics · Six-Step Interactive Export Model</span>
-        <h1>Seamless Steel Line Pipes: Export Business Plan</h1>
+        <span class="badge">Trade Analytics · Export Business Model</span>
+        <h1>Seamless Steel Line Pipes (HS 730419)</h1>
         <p class="subtitle">
-          Interactive decision model for Indian API 5L seamless line pipes (HS 730419). Adjust scorecard weights, weekly mill capacity, pricing, unit costs, and compliance readiness to see Year 1 economics update live.
+          Interactive 6-step export plan for Indian API 5L line pipes. Adjust weights, volume, price, and costs to recalculate Year 1 outcomes live.
         </p>
         <div class="meta-strip">
-          <span><strong>Analyst:</strong> Vyoman Jain (ID: DM272094)</span>
-          <span><strong>Program:</strong> PGDM Class of 2027, GLIM Chennai</span>
-          <span><strong>Data Sources:</strong> ITC Trade Map (2025), ITC MacMap (2026), DGFT ITC(HS)</span>
+          <span><strong>Vyoman Jain</strong> (DM272094)</span>
+          <span>PGDM 2027 · GLIM Chennai</span>
+          <span>Data: ITC Trade Map (2025), MacMap (2026), DGFT</span>
         </div>
       </div>
-      <button class="btn-reset" onclick="resetDefaults()">↺ Reset to Baseline Model</button>
+      <button class="btn-reset" onclick="resetDefaults()">↺ Reset Baseline</button>
     </div>
   </div>
 </header>
@@ -396,12 +388,12 @@
 <div class="container summary-wrapper">
   <div class="summary-card">
     <div class="summary-header">
-      <span class="summary-title">Live Export Plan Summary — Year 1</span>
-      <span class="summary-product">HS 730419 (India ITC-HS: 73041910 / 20 / 90) · API 5L Grade B / X42–X52</span>
+      <span class="summary-title">Live Year 1 Export Summary</span>
+      <span class="summary-product">HS 730419 (ITC-HS: 73041910 / 20 / 90) · API 5L Grade B / X42–X52</span>
     </div>
     <div class="kpi-grid">
       <div class="kpi-box">
-        <div class="kpi-label">Chosen Market</div>
+        <div class="kpi-label">Target Market</div>
         <div class="kpi-val val-teal" id="sum-market">USA</div>
         <div class="kpi-sub" id="sum-market-score">Score: 3.65 / 5.00 (#1)</div>
       </div>
@@ -416,29 +408,29 @@
         <div class="kpi-sub" id="sum-price-sub">@ $1,350 / MT CIF</div>
       </div>
       <div class="kpi-box">
-        <div class="kpi-label">Profit (Base Case)</div>
+        <div class="kpi-label">Base Profit</div>
         <div class="kpi-val val-teal" id="sum-profit">$1,248,000</div>
         <div class="kpi-sub" id="sum-margin-sub">Margin: $300 / MT</div>
       </div>
       <div class="kpi-box">
-        <div class="kpi-label">Break-Even Volume</div>
+        <div class="kpi-label">Break-Even</div>
         <div class="kpi-val" id="sum-breakeven">1,600 MT</div>
-        <div class="kpi-sub" id="sum-be-pct">27.8% of Y1 plan</div>
+        <div class="kpi-sub" id="sum-be-pct">27.8% of Y1 volume</div>
       </div>
       <div class="kpi-box">
         <div class="kpi-label">Worst-Case Profit</div>
         <div class="kpi-val val-amber" id="sum-worst">$168,000</div>
-        <div class="kpi-sub">Combined vol + tariff shock</div>
+        <div class="kpi-sub">Vol + tariff shock</div>
       </div>
       <div class="kpi-box">
         <div class="kpi-label">Edge (RCA · Price)</div>
         <div class="kpi-val" id="sum-edge">1.38 · -12.5%</div>
-        <div class="kpi-sub">vs World Avg ($1,280/t)</div>
+        <div class="kpi-sub">vs World avg ($1,280/t)</div>
       </div>
       <div class="kpi-box">
-        <div class="kpi-label">Border Readiness</div>
+        <div class="kpi-label">Border Ready</div>
         <div class="kpi-val val-blue" id="sum-ready">0%</div>
-        <div class="kpi-sub" id="sum-ready-count">0 of 8 milestones done</div>
+        <div class="kpi-sub" id="sum-ready-count">0 of 8 checks done</div>
       </div>
     </div>
   </div>
@@ -447,11 +439,11 @@
 <nav class="step-nav">
   <div class="container step-nav-inner">
     <a class="step-pill" href="#step1">1. Product &amp; HS Code</a>
-    <a class="step-pill" href="#step2">2. Prove the Edge</a>
-    <a class="step-pill" href="#step3">3. Pick the Market</a>
-    <a class="step-pill" href="#step4">4. How Much (Volume)</a>
+    <a class="step-pill" href="#step2">2. India's Edge</a>
+    <a class="step-pill" href="#step3">3. Market Choice</a>
+    <a class="step-pill" href="#step4">4. Volume Sizing</a>
     <a class="step-pill" href="#step5">5. Money &amp; Risk</a>
-    <a class="step-pill" href="#step6">6. Can We Get In?</a>
+    <a class="step-pill" href="#step6">6. Market Access</a>
   </div>
 </nav>
 
@@ -459,31 +451,30 @@
 
   <!-- STEP 1 -->
   <section class="step-card" id="step1">
-    <div class="step-tag">Step 1 · Product &amp; Customs Classification</div>
-    <h2>Find the Product's HS Address</h2>
-    <p class="step-desc">Global trade statistics harmonize up to 6 digits (HS 730419); India's national DGFT tariff schedule disaggregates further to 8 digits.</p>
+    <div class="step-tag">Step 1 · Product &amp; HS Code</div>
+    <h2>Product Classification</h2>
+    <p class="step-desc">Global trade harmonizes at 6 digits (HS 730419); India disaggregates to 8 digits under DGFT ITC(HS).</p>
 
     <div class="grid-2">
       <div class="panel">
-        <h3>Harmonized System (HS) Hierarchy</h3>
+        <h3>HS Code Hierarchy</h3>
         <div class="hs-row"><span class="hs-code">73</span><span><strong>Chapter:</strong> Articles of iron or steel</span></div>
-        <div class="hs-row"><span class="hs-code">7304</span><span><strong>Heading:</strong> Tubes, pipes &amp; hollow profiles, seamless, of iron/steel</span></div>
-        <div class="hs-row highlight"><span class="hs-code">730419</span><span><strong>Sub-heading (6-Digit Global):</strong> Line pipe of a kind used for oil or gas pipelines (excl. stainless steel 730411 &amp; cast iron)</span></div>
-        <div class="hs-row"><span class="hs-code">73041910</span><span><strong>India 8-Digit:</strong> Tubes and pipes (primary export line)</span></div>
+        <div class="hs-row"><span class="hs-code">7304</span><span><strong>Heading:</strong> Seamless iron/steel tubes &amp; pipes</span></div>
+        <div class="hs-row highlight"><span class="hs-code">730419</span><span><strong>Sub-heading (Global):</strong> Oil &amp; gas seamless line pipe (excl. stainless 730411)</span></div>
+        <div class="hs-row"><span class="hs-code">73041910</span><span><strong>India 8-Digit:</strong> Tubes and pipes (core line)</span></div>
         <div class="hs-row"><span class="hs-code">73041920</span><span><strong>India 8-Digit:</strong> Blanks for tubes and pipes</span></div>
-        <div class="hs-row"><span class="hs-code">73041990</span><span><strong>India 8-Digit:</strong> Other seamless line pipe specifications</span></div>
+        <div class="hs-row"><span class="hs-code">73041990</span><span><strong>India 8-Digit:</strong> Other seamless line pipes</span></div>
       </div>
 
       <div class="panel">
-        <h3>What Exactly Are We Exporting?</h3>
-        <p style="font-size:14px; margin-bottom:10px;">
-          <strong>Product Spec:</strong> Hot-finished &amp; cold-drawn seamless carbon/non-alloy steel line pipes manufactured to <strong>API 5L (Grade B, X42, X52)</strong> and <strong>ASTM A106</strong> standards for onshore/offshore oil &amp; gas gathering and transmission pipelines.
-        </p>
-        <p style="font-size:14px; margin-bottom:10px;">
-          <strong>Supply Base:</strong> Sourced from integrated Indian seamless pipe clusters in <strong>Maharashtra, Gujarat, and Odisha</strong> with direct highway/rail connectivity to <strong>Mundra and Nhava Sheva</strong> ports.
-        </p>
+        <h3>Export Scope &amp; Supply Base</h3>
+        <ul class="spec-list">
+          <li><strong>Specification:</strong> Seamless non-alloy carbon steel line pipes meeting <strong>API 5L (Grade B, X42, X52)</strong> and <strong>ASTM A106</strong> standards.</li>
+          <li><strong>End Use:</strong> Onshore and offshore oil &amp; gas gathering and transmission pipelines.</li>
+          <li><strong>Indian Hubs:</strong> Sourced from API-certified mills in <strong>Maharashtra, Gujarat, and Odisha</strong> near Mundra and Nhava Sheva ports.</li>
+        </ul>
         <div class="callout teal">
-          <strong>Why Code Precision Matters:</strong> Stainless seamless line pipes sit in <code>730411</code> and welded ERW/LSAW pipes sit in <code>7305/7306</code>. Mixing codes distorts Section 232 duty filings and buyer tender eligibility.
+          <strong>Classification Rule:</strong> Stainless seamless pipes sit in <code>730411</code>; welded ERW/LSAW pipes sit in <code>7305/7306</code>. Exact HS coding prevents customs holds.
         </div>
       </div>
     </div>
@@ -491,17 +482,17 @@
 
   <!-- STEP 2 -->
   <section class="step-card" id="step2">
-    <div class="step-tag">Step 2 · Competitiveness &amp; Rival Mapping</div>
-    <h2>Do We Have an Edge? (RCA, Unit Price &amp; ESI)</h2>
-    <p class="step-desc">2025 ITC Trade Map data shows India ranks #6 globally ($105.94M across 94,606 MT; +50% p.a. growth over 2023–25).</p>
+    <div class="step-tag">Step 2 · Competitiveness &amp; Rivals</div>
+    <h2>India's Export Edge (RCA, Unit Price &amp; ESI)</h2>
+    <p class="step-desc">In 2025, India ranked #6 globally with $105.94M exported (94,606 MT; +50% p.a. 2-year growth).</p>
 
     <div class="grid-2">
       <div class="panel">
-        <h3>Revealed Comparative Advantage (RCA Simulator)</h3>
+        <h3>Revealed Comparative Advantage (RCA)</h3>
         <div class="control-group">
           <div class="control-header">
-            <span>India's share of world HS 730419 exports (%)</span>
-            <span>2025 Actual: 2.54%</span>
+            <span>India share of world HS 730419 exports (%)</span>
+            <span>Actual: 2.54%</span>
           </div>
           <div class="control-input-row">
             <input type="range" id="in-prod-share" min="0.5" max="10" step="0.02" value="2.54" oninput="syncInput('in-prod-share','num-prod-share'); updateAll();" />
@@ -511,8 +502,8 @@
 
         <div class="control-group">
           <div class="control-header">
-            <span>India's share of ALL world merchandise exports (%)</span>
-            <span>2025 Actual: 1.85%</span>
+            <span>India share of all world exports (%)</span>
+            <span>Actual: 1.85%</span>
           </div>
           <div class="control-input-row">
             <input type="range" id="in-tot-share" min="0.5" max="5" step="0.01" value="1.85" oninput="syncInput('in-tot-share','num-tot-share'); updateAll();" />
@@ -521,27 +512,27 @@
         </div>
 
         <div class="callout teal" id="rca-output">
-          <strong>RCA = 2.54% ÷ 1.85% = 1.38</strong> → Positive Comparative Advantage (India punches ~1.4× its overall merchandise trade weight).
+          <strong>RCA = 2.54% ÷ 1.85% = 1.38</strong> → Positive comparative advantage (1.38× global trade weight).
         </div>
 
-        <div style="margin-top:16px;">
+        <div style="margin-top:14px;">
           <div class="control-header">
-            <span>Unit Price Benchmark (2025 Export Unit Value)</span>
-            <span class="val-teal" id="price-edge-badge">12.5% Cost Edge</span>
+            <span>Unit Value Benchmark (2025)</span>
+            <span class="val-teal">12.5% Cost Edge</span>
           </div>
           <p style="font-size:13.5px; color:var(--muted);">
-            India exports at <strong>$1,120 / MT</strong> vs. the World average of <strong>$1,280 / MT</strong>—positioning India in the sweet spot between Chinese commodity pipes ($878/t) and high-alloy European pipes ($2,793–$6,686/t).
+            India's unit price (<strong>$1,120/MT</strong>) beats the world average (<strong>$1,280/MT</strong>)—positioned above Chinese commodity pipes ($878/t) and well below European specialty pipes ($2,793–$6,686/t).
           </p>
         </div>
       </div>
 
       <div class="panel">
-        <h3>Top 3 Global Rivals &amp; Export Similarity Index (ESI)</h3>
+        <h3>Top 3 Rivals &amp; Export Similarity Index (ESI)</h3>
         <table>
           <thead>
             <tr>
               <th>Exporter</th>
-              <th class="num">2025 Exports</th>
+              <th class="num">2025 Value</th>
               <th class="num">Share</th>
               <th class="num">Unit Val</th>
               <th class="num">ESI vs India</th>
@@ -579,7 +570,7 @@
           </tbody>
         </table>
         <div class="callout amber">
-          <strong>Strategic Insight:</strong> China is the largest exporter globally, but <strong>Italy is India's closest head-to-head market rival (ESI = 30.1%)</strong> because both compete heavily in the USA and Gulf EPC markets. Also note India's destination HHI is <strong>0.54</strong> (75.6% goes to Canada &amp; USA).
+          <strong>Key Takeaway:</strong> <strong>Italy (ESI = 30.1%)</strong> is India's closest direct rival in US and Gulf tenders. India's destination <strong>HHI = 0.54</strong> (75.6% goes to Canada &amp; USA).
         </div>
       </div>
     </div>
@@ -587,40 +578,40 @@
 
   <!-- STEP 3 -->
   <section class="step-card" id="step3">
-    <div class="step-tag">Step 3 · Target Market Selection &amp; Robustness</div>
-    <h2>Score the Top 5 Importing Markets</h2>
-    <p class="step-desc">Adjust criterion weights (auto-rescaled to 100%) or test exporter archetypes to verify which market wins.</p>
+    <div class="step-tag">Step 3 · Market Selection &amp; Sensitivity</div>
+    <h2>Weighted Scorecard (Top 5 Importers)</h2>
+    <p class="step-desc">Adjust criterion weights (auto-normalized to 100%) to test ranking robustness across exporter strategies.</p>
 
     <div class="preset-bar">
-      <button class="btn-preset active" id="preset-base" onclick="applyPreset(30,20,25,25,'preset-base')">Baseline (30 / 20 / 25 / 25)</button>
-      <button class="btn-preset" id="preset-scale" onclick="applyPreset(40,15,15,30,'preset-scale')">Scale &amp; Traction (40 / 15 / 15 / 30)</button>
-      <button class="btn-preset" id="preset-growth" onclick="applyPreset(20,30,30,20,'preset-growth')">Growth &amp; High Unit Value (20 / 30 / 30 / 20)</button>
-      <button class="btn-preset" id="preset-offshore" onclick="applyPreset(15,25,45,15,'preset-offshore')">Offshore Spec Seeker (15 / 25 / 45 / 15)</button>
+      <button class="btn-preset active" id="preset-base" onclick="applyPreset(30,20,25,25,'preset-base')">Baseline (30/20/25/25)</button>
+      <button class="btn-preset" id="preset-scale" onclick="applyPreset(40,15,15,30,'preset-scale')">Scale &amp; Share (40/15/15/30)</button>
+      <button class="btn-preset" id="preset-growth" onclick="applyPreset(20,30,30,20,'preset-growth')">Growth &amp; Margin (20/30/30/20)</button>
+      <button class="btn-preset" id="preset-offshore" onclick="applyPreset(15,25,45,15,'preset-offshore')">Offshore Spec (15/25/45/15)</button>
     </div>
 
-    <div class="grid-2" style="margin-bottom:18px;">
+    <div class="grid-2" style="margin-bottom:16px;">
       <div class="panel">
-        <h3>Criterion Weights (Auto-Normalized to 100%)</h3>
+        <h3>Criterion Weights</h3>
         <div class="control-group">
-          <div class="control-header"><span>Import Market Size (2025 $)</span><span id="w-size-pct">30.0%</span></div>
+          <div class="control-header"><span>Import Market Size ($)</span><span id="w-size-pct">30.0%</span></div>
           <div class="control-input-row">
             <input type="range" id="w-size" min="0" max="100" value="30" oninput="updateAll()" />
           </div>
         </div>
         <div class="control-group">
-          <div class="control-header"><span>5-Year Import Growth (% p.a.)</span><span id="w-growth-pct">20.0%</span></div>
+          <div class="control-header"><span>5-Year Import Growth (%)</span><span id="w-growth-pct">20.0%</span></div>
           <div class="control-input-row">
             <input type="range" id="w-growth" min="0" max="100" value="20" oninput="updateAll()" />
           </div>
         </div>
         <div class="control-group">
-          <div class="control-header"><span>Import Unit Value ($ / ton)</span><span id="w-uv-pct">25.0%</span></div>
+          <div class="control-header"><span>Unit Value ($/MT)</span><span id="w-uv-pct">25.0%</span></div>
           <div class="control-input-row">
             <input type="range" id="w-uv" min="0" max="100" value="25" oninput="updateAll()" />
           </div>
         </div>
         <div class="control-group" style="margin-bottom:0;">
-          <div class="control-header"><span>India's Existing Share (%)</span><span id="w-share-pct">25.0%</span></div>
+          <div class="control-header"><span>India's Current Share (%)</span><span id="w-share-pct">25.0%</span></div>
           <div class="control-input-row">
             <input type="range" id="w-share" min="0" max="100" value="25" oninput="updateAll()" />
           </div>
@@ -628,21 +619,21 @@
       </div>
 
       <div class="panel">
-        <h3>Live Weighted Ranking &amp; Mirror Audit</h3>
+        <h3>Live Weighted Ranking</h3>
         <div id="scorecard-bars"></div>
-        <div class="callout" style="margin-top:14px;">
-          <strong>Session 1 Mirror Data Audit:</strong> US Customs records <strong>$55.91M</strong> imported from India vs. India's <strong>$38.01M</strong> export record (<strong>+$17.90M</strong> CIF freight/insurance &amp; bonded warehouse lag). We trust the US importer figure. UAE, Norway, Guyana &amp; Angola show $0 mirror discrepancy.
+        <div class="callout" style="margin-top:12px;">
+          <strong>Mirror Data Check:</strong> US Customs logs <strong>$55.91M</strong> imported from India vs. India's <strong>$38.01M</strong> export record (<strong>+$17.90M</strong> CIF &amp; warehouse lag). US import data is used; all other markets show $0 gap.
         </div>
       </div>
     </div>
 
     <div class="panel" style="overflow-x:auto;">
-      <h3>Evidence &amp; 1–5 Standardized Scoring Matrix (ITC Trade Map 2025)</h3>
+      <h3>Market Evidence &amp; 1–5 Scoring Matrix (2025)</h3>
       <table>
         <thead>
           <tr>
-            <th>Importing Market</th>
-            <th class="num">2025 Imports</th>
+            <th>Market</th>
+            <th class="num">Imports</th>
             <th class="num">5Y Growth</th>
             <th class="num">Unit Value</th>
             <th class="num">India Share</th>
@@ -657,15 +648,15 @@
 
   <!-- STEP 4 -->
   <section class="step-card" id="step4">
-    <div class="step-tag">Step 4 · Volume Sizing &amp; Market Absorption</div>
-    <h2>How Much Can We Sell in Year 1?</h2>
-    <p class="step-desc">Cross-check bottom-up mill allocation against top-down target market import volume.</p>
+    <div class="step-tag">Step 4 · Volume Sizing</div>
+    <h2>Year 1 Supply vs. Market Demand</h2>
+    <p class="step-desc">Reconcile bottom-up mill capacity against top-down target market imports.</p>
 
     <div class="grid-2">
       <div class="panel">
-        <h3>Bottom-Up: Mill Supply Capacity</h3>
+        <h3>Bottom-Up Capacity</h3>
         <div class="control-group">
-          <div class="control-header"><span>Weekly Export Allocation (MT / week)</span><span>~6 containers/wk</span></div>
+          <div class="control-header"><span>Weekly Dispatch (MT / week)</span><span>~6 containers/wk</span></div>
           <div class="control-input-row">
             <input type="range" id="in-wk-vol" min="20" max="350" step="5" value="120" oninput="syncInput('in-wk-vol','num-wk-vol'); updateAll();" />
             <input type="number" id="num-wk-vol" min="20" max="350" step="5" value="120" oninput="syncInput('num-wk-vol','in-wk-vol'); updateAll();" />
@@ -673,7 +664,7 @@
         </div>
 
         <div class="control-group">
-          <div class="control-header"><span>Operating Dispatch Weeks / Year</span><span>4 wks maintenance</span></div>
+          <div class="control-header"><span>Operating Weeks / Year</span><span>4 wks maintenance</span></div>
           <div class="control-input-row">
             <input type="range" id="in-weeks" min="24" max="52" step="1" value="48" oninput="syncInput('in-weeks','num-weeks'); updateAll();" />
             <input type="number" id="num-weeks" min="24" max="52" step="1" value="48" oninput="syncInput('num-weeks','in-weeks'); updateAll();" />
@@ -681,44 +672,42 @@
         </div>
 
         <div class="control-group">
-          <div class="control-header"><span>Selling Price CIF ($ / MT)</span><span>API 5L X42–X52</span></div>
+          <div class="control-header"><span>CIF Selling Price ($ / MT)</span><span>API 5L X42–X52</span></div>
           <div class="control-input-row">
             <input type="range" id="in-price" min="950" max="2600" step="10" value="1350" oninput="syncInput('in-price','num-price'); updateAll();" />
             <input type="number" id="num-price" min="950" max="2600" step="10" value="1350" oninput="syncInput('num-price','in-price'); updateAll();" />
           </div>
         </div>
 
-        <div class="callout teal" id="bottom-up-box">
-          <strong>120 MT/wk × 48 weeks = 5,760 MT</strong> × $1,350/MT = <strong>$7,776,000</strong> Year 1 Revenue.
-        </div>
+        <div class="callout teal" id="bottom-up-box"></div>
       </div>
 
       <div class="panel">
-        <h3>Top-Down: Target Market Sanity Check</h3>
-        <p style="font-size:14px; margin-bottom:10px;" id="top-down-text"></p>
+        <h3>Top-Down Sanity Check</h3>
+        <p style="font-size:13.5px; margin-bottom:10px;" id="top-down-text"></p>
         <div class="control-header">
-          <span>Target Market Volume Share Captured</span>
+          <span>Target Import Share Captured</span>
           <span class="val-blue" id="td-share-val">1.93%</span>
         </div>
-        <div class="bar-track" style="height:14px;">
+        <div class="bar-track" style="height:13px;">
           <div class="bar-fill" id="td-share-bar" style="width:19.3%;"></div>
         </div>
-        <div class="callout" id="td-verdict" style="margin-top:16px;"></div>
+        <div class="callout" id="td-verdict" style="margin-top:14px;"></div>
       </div>
     </div>
   </section>
 
   <!-- STEP 5 -->
   <section class="step-card" id="step5">
-    <div class="step-tag">Step 5 · Unit Economics, Break-Even &amp; Stress Test</div>
-    <h2>Money and Downside Risk</h2>
-    <p class="step-desc">Test how changes in variable production/freight costs or annual fixed overheads affect break-even volume and pessimistic stress scenarios.</p>
+    <div class="step-tag">Step 5 · Unit Economics &amp; Stress Test</div>
+    <h2>Costs, Break-Even &amp; Downside Risk</h2>
+    <p class="step-desc">Model unit margins, break-even tonnage, and profit resilience under pessimistic shocks.</p>
 
-    <div class="grid-2" style="margin-bottom:18px;">
+    <div class="grid-2">
       <div class="panel">
-        <h3>Cost Inputs &amp; Break-Even Calculator</h3>
+        <h3>Cost Inputs &amp; Break-Even</h3>
         <div class="control-group">
-          <div class="control-header"><span>Variable Cost per Ton ($ / MT)</span><span>Billet + NDT + Freight</span></div>
+          <div class="control-header"><span>Variable Cost ($ / MT)</span><span>Billet + NDT + Freight</span></div>
           <div class="control-input-row">
             <input type="range" id="in-vc" min="750" max="1800" step="10" value="1050" oninput="syncInput('in-vc','num-vc'); updateAll();" />
             <input type="number" id="num-vc" min="750" max="1800" step="10" value="1050" oninput="syncInput('num-vc','in-vc'); updateAll();" />
@@ -734,12 +723,12 @@
         </div>
 
         <table>
-          <thead><tr><th>Variable Cost Component (Baseline)</th><th class="num">USD / MT</th></tr></thead>
+          <thead><tr><th>Variable Cost Breakdown (Baseline)</th><th class="num">USD / MT</th></tr></thead>
           <tbody>
-            <tr><td>Seamless mother-pipe / steel billet conversion</td><td class="num">$740</td></tr>
-            <tr><td>Beveling, VCI anti-corrosion coating &amp; API 5L NDT</td><td class="num">$110</td></tr>
-            <tr><td>Inland haulage (Mundra/Nhava Sheva) &amp; port handling</td><td class="num">$55</td></tr>
-            <tr><td>Ocean freight (break-bulk/open-top) &amp; marine insurance</td><td class="num">$145</td></tr>
+            <tr><td>Seamless mother-pipe / billet conversion</td><td class="num">$740</td></tr>
+            <tr><td>Beveling, VCI coating &amp; API 5L NDT</td><td class="num">$110</td></tr>
+            <tr><td>Inland haulage &amp; port handling</td><td class="num">$55</td></tr>
+            <tr><td>Ocean freight &amp; marine insurance</td><td class="num">$145</td></tr>
           </tbody>
         </table>
 
@@ -747,21 +736,21 @@
       </div>
 
       <div class="panel">
-        <h3>Year 1 Downside Stress Test</h3>
+        <h3>Pessimistic Stress Test</h3>
         <table>
           <thead>
             <tr>
-              <th>Line Item</th>
-              <th class="num">Base Case</th>
-              <th class="num">Pess. 1: Price/Freight</th>
-              <th class="num">Pess. 2: -30% Vol</th>
-              <th class="num">Worst-Case Combined</th>
+              <th>Metric</th>
+              <th class="num">Base</th>
+              <th class="num">Pess. 1 (Price/Frt)</th>
+              <th class="num">Pess. 2 (-30% Vol)</th>
+              <th class="num">Worst-Case</th>
             </tr>
           </thead>
           <tbody id="stress-body"></tbody>
         </table>
-        <div class="callout amber" style="margin-top:14px;">
-          <strong>Shock Assumptions:</strong> <em>Pess. 1</em> models a 10% realization price drop + $35/MT ocean freight spike. <em>Pess. 2</em> models a 30% EPC tender volume delay. <em>Worst-Case</em> combines a 25% volume drop with 10% tariff/price absorption and +$15/MT compliance cost.
+        <div class="callout amber" style="margin-top:12px;">
+          <strong>Shocks:</strong> <em>Pess. 1:</em> -10% price &amp; +$35/t freight. <em>Pess. 2:</em> -30% EPC order volume. <em>Worst-Case:</em> -25% volume, -10% tariff/price absorption &amp; +$15/t compliance.
         </div>
       </div>
     </div>
@@ -769,9 +758,9 @@
 
   <!-- STEP 6 -->
   <section class="step-card" id="step6">
-    <div class="step-tag">Step 6 · Tariffs, NTMs, Trade Remedies &amp; Readiness</div>
-    <h2>Can We Get In? (ITC MacMap Access Check)</h2>
-    <p class="step-desc">Inspect tariff regimes, trade remedies, and non-tariff measures across candidate markets, then track pre-shipment compliance readiness.</p>
+    <div class="step-tag">Step 6 · Market Access &amp; Compliance</div>
+    <h2>Tariffs, NTMs &amp; Border Readiness</h2>
+    <p class="step-desc">Compare ITC MacMap access barriers across markets and track pre-shipment compliance.</p>
 
     <div class="preset-bar" id="access-tabs"></div>
 
@@ -779,10 +768,10 @@
       <div class="panel" id="access-details"></div>
 
       <div class="panel">
-        <h3>Pre-Shipment Border Readiness Checklist</h3>
-        <p style="font-size:13.5px; color:var(--muted); margin-bottom:12px;">Tick each completed milestone to update your border readiness score in the top summary panel:</p>
+        <h3>Pre-Shipment Readiness Checklist</h3>
+        <p style="font-size:13px; color:var(--muted); margin-bottom:10px;">Check completed items to update readiness in the summary panel:</p>
         <div id="checklist-container"></div>
-        <div class="bar-track" style="height:12px; margin-top:12px;">
+        <div class="bar-track" style="height:11px; margin-top:10px;">
           <div class="bar-fill" id="ready-bar" style="width:0%;"></div>
         </div>
       </div>
@@ -793,7 +782,7 @@
 
 <footer>
   <div class="container">
-    Trade Analytics Individual Assignment · Seamless Steel Line Pipes (HS 730419) · Built by Vyoman Jain (DM272094) using ITC Trade Map &amp; MacMap Data
+    Trade Analytics · HS 730419 Export Business Model · Vyoman Jain (DM272094) · ITC Trade Map &amp; MacMap Data
   </div>
 </footer>
 
@@ -805,16 +794,16 @@
       growth: 22, unitVal: 1962, indiaShare: 9.54,
       scores: { size: 5, growth: 2, uv: 2, share: 5 },
       mfn: "0% (Free) on HS 73041910",
-      pref: "None (MFN applies; rivals Italy 0% MFN, Mexico 0% USMCA)",
-      remedies: "Yes — Section 232 Tariff on Steel (eff. 06/04/2026) & Section 301 Forced Labor list (eff. 24/07/2026; Sec. 232 steel exempt from stacking).",
-      ntmCount: "7 Total Measures (2 Product-Specific TBT + 5 General)",
+      pref: "None (Rivals: Italy 0% MFN; Mexico 0% USMCA)",
+      remedies: "Yes — Section 232 Steel Tariff (06/04/2026) & Section 301 Forced Labor list (24/07/2026; Sec. 232 steel exempt from stacking).",
+      ntmCount: "7 Measures (2 Product-Specific TBT + 5 General)",
       ntms: [
-        "TBT Testing (B820): Mandatory API 5L / ASTM A106 / USCG Title 46 CFR Part 164 hydrostatic & NDT testing + Mill Test Certificates.",
-        "TBT Labelling (B310): Permanent die-stamping/stenciling of heat number, API grade, approval number & 'Made in India' on each pipe/bundle.",
-        "Import Licensing (SIMA): Mandatory US Commerce Steel Import Monitoring & Analysis license declaring country of melt and pour.",
-        "SPS Measures: 0 product-specific rules (USDA APHIS heat/fumigation applies only to wooden packing dunnage)."
+        "TBT Testing (B820): API 5L / ASTM A106 / USCG CFR 164 hydrostatic & NDT tests + MTC.",
+        "TBT Labelling (B310): Stenciled heat number, API grade, approval code & 'Made in India'.",
+        "Licensing (SIMA): US Commerce Steel Import Monitoring license (melt & pour country).",
+        "SPS: 0 product-specific rules (APHIS fumigation applies only to wood dunnage)."
       ],
-      route: "Mundra / Nhava Sheva → Suez / Atlantic (32–38 days) → Port of Houston, TX (Break-bulk / Open-top containers)."
+      route: "Mundra / Nhava Sheva → Suez / Atlantic (32–38 days) → Houston, TX (Break-bulk / Open-top)."
     },
     {
       id: "UAE", name: "UAE",
@@ -822,15 +811,15 @@
       growth: 24, unitVal: 1166, indiaShare: 0.31,
       scores: { size: 4, growth: 2, uv: 1, share: 3 },
       mfn: "5.00% on HS 730419000000",
-      pref: "2.50% Preferential Duty under India–UAE CEPA (in force since May 2022)",
-      remedies: "No active trade remedies (0 ADD / CVD / Safeguards).",
-      ntmCount: "16 Total Measures (7 Product-Specific GCC/GSO + 9 General)",
+      pref: "2.50% Preferential Duty (India–UAE CEPA)",
+      remedies: "None (0 ADD / CVD / Safeguards).",
+      ntmCount: "16 Measures (7 GCC/GSO Product-Specific + 9 General)",
       ntms: [
-        "TBT Quality & Standards (B700/B820): Mandatory GCC/GSO technical conformity & mechanical testing for metallic pipes.",
-        "TBT Labelling (B310): Mandatory Arabic + English markings showing origin, manufacturer, net weight & batch/heat specs.",
-        "Customs Formalities (C900): UAE importer registration under Unified National Customs Number system."
+        "TBT Standards (B700/B820): GCC/GSO mechanical & quality conformity testing.",
+        "TBT Labelling (B310): Arabic + English origin, weight & batch markings.",
+        "Customs (C900): Importer registration under Unified National Customs Number."
       ],
-      route: "Mundra Port → Jebel Ali, Dubai (3–4 days transit; zero Strait of Hormuz chokepoint exposure)."
+      route: "Mundra → Jebel Ali, Dubai (3–4 days; zero Strait of Hormuz bottleneck)."
     },
     {
       id: "Norway", name: "Norway",
@@ -838,59 +827,59 @@
       growth: 39, unitVal: 5464, indiaShare: 0.00,
       scores: { size: 2, growth: 3, uv: 5, share: 1 },
       mfn: "0% (Free)",
-      pref: "0% (EEA partners Germany/Italy hold ~61% share)",
-      remedies: "No active trade remedies.",
-      ntmCount: "EU/EEA Technical & Environmental Directives",
+      pref: "0% (EEA rivals Germany & Italy hold ~61% share)",
+      remedies: "None.",
+      ntmCount: "EU/EEA Subsea & Environmental Directives",
       ntms: [
-        "NORSOK M-630 / DNV-OS-F101 subsea pipeline qualification required by North Sea operators.",
-        "PED (Pressure Equipment Directive 2014/68/EU) CE/conformity certification.",
-        "Strict low-carbon / Environmental Product Declaration (EPD) reporting."
+        "NORSOK M-630 / DNV-OS-F101 subsea pipeline qualification.",
+        "EU Pressure Equipment Directive (PED) conformity.",
+        "Environmental Product Declaration (EPD) carbon reporting."
       ],
-      route: "Nhava Sheva → Rotterdam / Stavanger (35–42 days). High entry barrier due to 0% current Indian share & CRA subsea specs."
+      route: "Nhava Sheva → Rotterdam / Stavanger (35–42 days). High entry barrier (0% Indian share)."
     },
     {
       id: "Guyana", name: "Guyana",
       importsM: 210.46, importTons: 40978, indiaTons: 2,
       growth: 233, unitVal: 5136, indiaShare: 0.005,
       scores: { size: 2, growth: 5, uv: 4, share: 1 },
-      mfn: "5% CARICOM CET (often project-exempt for offshore oil operators)",
+      mfn: "5% CARICOM CET",
       pref: "None",
-      remedies: "No active trade remedies.",
-      ntmCount: "GNBS Standards & Offshore EPC Vendor Qualification",
+      remedies: "None.",
+      ntmCount: "GNBS Standards & Offshore EPC Vendor Approval",
       ntms: [
-        "ExxonMobil / Stabroek Block Tier-1 EPC vendor pre-qualification (API 5L / DNV subsea riser & flowline specs).",
-        "Guyana National Bureau of Standards (GNBS) inspection & certificate of conformity.",
-        "Strict marine corrosion-resistant alloy (CRA) / heavy-wall offshore testing."
+        "Stabroek Block Tier-1 EPC pre-qualification (API 5L / DNV subsea specs).",
+        "GNBS certificate of conformity & inspection.",
+        "Corrosion-resistant alloy (CRA) / heavy-wall offshore testing."
       ],
-      route: "Nhava Sheva → Georgetown / Trinidad transshipment (42–50 days)."
+      route: "Nhava Sheva → Georgetown via Trinidad (42–50 days)."
     },
     {
       id: "Angola", name: "Angola",
       importsM: 159.75, importTons: 30092, indiaTons: 57,
       growth: 20, unitVal: 5309, indiaShare: 0.19,
       scores: { size: 1, growth: 1, uv: 5, share: 2 },
-      mfn: "2%–5% Customs Tariff",
+      mfn: "2%–5% Customs Duty",
       pref: "None",
-      remedies: "No active trade remedies.",
+      remedies: "None.",
       ntmCount: "ANPG Local Content & Pre-Shipment Inspection",
       ntms: [
-        "CNCA (Conselho Nacional de Carregadores de Angola) mandatory loading certificate.",
-        "ANPG (National Oil, Gas & Biofuels Agency) technical & local-content compliance.",
-        "Pre-shipment SGS/Bureau Veritas inspection & Portuguese/English documentation."
+        "CNCA mandatory loading certificate.",
+        "ANPG oil & gas technical local-content approval.",
+        "Pre-shipment SGS/BV inspection & Portuguese/English docs."
       ],
-      route: "Nhava Sheva → Port of Luanda (24–30 days via Cape/Indian Ocean)."
+      route: "Nhava Sheva → Port of Luanda (24–30 days)."
     }
   ];
 
   const CHECKLIST_ITEMS = [
-    "DGFT IEC registration & EEPC India engineering export membership",
-    "API 5L Monogram & ISO 9001/14001 mill certification active",
-    "Third-party SGS / Bureau Veritas hydrostatic & ultrasonic NDT test report",
-    "Mill Test Certificates (MTC EN 10204 3.1) verifying country of melt & pour",
-    "US Commerce SIMA (Steel Import Monitoring & Analysis) license filed",
-    "Pipe body stenciling (Heat No., API Grade, Size, 'Made in India') verified",
-    "ISPM-15 heat-treated wooden dunnage & VCI end-cap corrosion protection",
-    "Confirmed Irrevocable L/C with Section 232 tariff pass-through clause & marine insurance"
+    "DGFT IEC & EEPC India registration active",
+    "API 5L Monogram & ISO 9001/14001 mill certification valid",
+    "SGS / Bureau Veritas hydrostatic & ultrasonic NDT report",
+    "EN 10204 3.1 Mill Test Certificates (melt & pour origin)",
+    "US Commerce SIMA import license filed",
+    "Pipe stenciling (Heat No., API Grade, 'Made in India') verified",
+    "ISPM-15 heat-treated wood dunnage & VCI end caps",
+    "Irrevocable L/C with Sec. 232 pass-through clause & insurance"
   ];
 
   let selectedAccessMarket = "USA";
@@ -949,16 +938,16 @@
   function renderAccessDetails() {
     const m = MARKETS.find(x => x.id === selectedAccessMarket) || MARKETS[0];
     document.getElementById("access-details").innerHTML = `
-      <h3>Market Access Profile: ${m.name}</h3>
-      <p style="font-size:13.5px; margin-bottom:8px;"><strong>MFN Tariff:</strong> ${m.mfn}</p>
-      <p style="font-size:13.5px; margin-bottom:8px;"><strong>Preferential Access:</strong> ${m.pref}</p>
-      <p style="font-size:13.5px; margin-bottom:8px;"><strong>Trade Remedies:</strong> ${m.remedies}</p>
-      <p style="font-size:13.5px; margin-bottom:8px;"><strong>Regulatory Measures:</strong> ${m.ntmCount}</p>
-      <ul style="padding-left:18px; font-size:13.5px; color:var(--text); margin-bottom:12px;">
-        ${m.ntms.map(n => `<li style="margin-bottom:5px;">${n}</li>`).join("")}
+      <h3>Access Profile: ${m.name}</h3>
+      <p style="font-size:13.5px; margin-bottom:6px;"><strong>MFN Duty:</strong> ${m.mfn}</p>
+      <p style="font-size:13.5px; margin-bottom:6px;"><strong>Preferential:</strong> ${m.pref}</p>
+      <p style="font-size:13.5px; margin-bottom:6px;"><strong>Trade Remedies:</strong> ${m.remedies}</p>
+      <p style="font-size:13.5px; margin-bottom:8px;"><strong>NTMs:</strong> ${m.ntmCount}</p>
+      <ul class="spec-list" style="margin-bottom:10px;">
+        ${m.ntms.map(n => `<li>${n}</li>`).join("")}
       </ul>
       <div class="callout teal">
-        <strong>Logistics Route:</strong> ${m.route}
+        <strong>Logistics:</strong> ${m.route}
       </div>
     `;
   }
@@ -978,21 +967,19 @@
     const done = checkedState.filter(Boolean).length;
     const pct = Math.round((done / CHECKLIST_ITEMS.length) * 100);
     document.getElementById("sum-ready").textContent = pct + "%";
-    document.getElementById("sum-ready-count").textContent = `${done} of ${CHECKLIST_ITEMS.length} milestones done`;
+    document.getElementById("sum-ready-count").textContent = `${done} of ${CHECKLIST_ITEMS.length} checks done`;
     document.getElementById("ready-bar").style.width = pct + "%";
   }
 
   function updateAll() {
-    // 1. RCA
     const prodShare = parseFloat(document.getElementById("in-prod-share").value) || 2.54;
     const totShare = parseFloat(document.getElementById("in-tot-share").value) || 1.85;
     const rca = prodShare / totShare;
-    const rcaTier = rca > 4 ? "Strong Edge" : rca >= 2 ? "Medium Edge" : rca >= 1 ? "Positive Comparative Advantage" : "No Revealed Advantage";
+    const rcaTier = rca > 4 ? "Strong advantage" : rca >= 2 ? "Medium advantage" : rca >= 1 ? "Positive comparative advantage" : "No revealed advantage";
     document.getElementById("rca-output").innerHTML =
-      `<strong>RCA = ${prodShare.toFixed(2)}% ÷ ${totShare.toFixed(2)}% = ${rca.toFixed(2)}</strong> → ${rcaTier} (India punches ${rca.toFixed(2)}× its overall merchandise trade weight).`;
+      `<strong>RCA = ${prodShare.toFixed(2)}% ÷ ${totShare.toFixed(2)}% = ${rca.toFixed(2)}</strong> → ${rcaTier} (${rca.toFixed(2)}× global trade weight).`;
     document.getElementById("sum-edge").textContent = `${rca.toFixed(2)} · -12.5%`;
 
-    // 2. Scorecard Weights
     let wS = parseFloat(document.getElementById("w-size").value) || 0;
     let wG = parseFloat(document.getElementById("w-growth").value) || 0;
     let wU = parseFloat(document.getElementById("w-uv").value) || 0;
@@ -1016,7 +1003,7 @@
     document.getElementById("sum-market-score").textContent = `Score: ${winner.weightedScore.toFixed(2)} / 5.00 (#1)`;
 
     document.getElementById("scorecard-bars").innerHTML = ranked.map((m, i) => `
-      <div style="margin-bottom:10px;">
+      <div style="margin-bottom:9px;">
         <div style="display:flex; justify-content:space-between; font-size:13.5px; font-weight:${i===0?'800':'600'};">
           <span>#${i+1} ${m.name}</span>
           <span>${m.weightedScore.toFixed(2)} / 5.00</span>
@@ -1039,7 +1026,6 @@
       </tr>
     `).join("");
 
-    // 3. Volume & Top-Down Sanity Check
     const wkVol = parseFloat(document.getElementById("in-wk-vol").value) || 0;
     const weeks = parseFloat(document.getElementById("in-weeks").value) || 0;
     const price = parseFloat(document.getElementById("in-price").value) || 0;
@@ -1047,38 +1033,36 @@
     const revenue = totalVol * price;
 
     document.getElementById("bottom-up-box").innerHTML =
-      `<strong>${wkVol} MT/wk × ${weeks} weeks = ${totalVol.toLocaleString()} MT</strong> × $${price.toLocaleString()}/MT = <strong>${fmtUSD(revenue)}</strong> Year 1 Revenue.`;
+      `<strong>${wkVol} MT/wk × ${weeks} wks = ${totalVol.toLocaleString()} MT</strong> × $${price.toLocaleString()}/MT = <strong>${fmtUSD(revenue)}</strong> Revenue.`;
 
     const shareOfWinner = (totalVol / winner.importTons) * 100;
     document.getElementById("top-down-text").innerHTML =
-      `<strong>${winner.name}</strong> imported <strong>${winner.importTons.toLocaleString()} MT ($${winner.importsM.toFixed(2)}M)</strong> of HS 730419 in 2025 (India supplied ${winner.indiaTons.toLocaleString()} MT). Our Year 1 plan of <strong>${totalVol.toLocaleString()} MT</strong> captures <strong>${shareOfWinner.toFixed(2)}%</strong> of total ${winner.name} imports.`;
+      `<strong>${winner.name}</strong> imported <strong>${winner.importTons.toLocaleString()} MT ($${winner.importsM.toFixed(2)}M)</strong> in 2025 (India: ${winner.indiaTons.toLocaleString()} MT). Our Year 1 plan (<strong>${totalVol.toLocaleString()} MT</strong>) equals <strong>${shareOfWinner.toFixed(2)}%</strong> of ${winner.name} imports.`;
     document.getElementById("td-share-val").textContent = shareOfWinner.toFixed(2) + "%";
     document.getElementById("td-share-bar").style.width = Math.min(100, shareOfWinner * 10) + "%";
 
     let tdVerdict = "";
     if (shareOfWinner < 0.75) {
-      tdVerdict = "<strong>Conservative (<0.75% of target market):</strong> Easily absorbable by a single EPC distributor; room to scale mill allocation.";
+      tdVerdict = "<strong>Conservative (&lt;0.75% share):</strong> Easily absorbed by one distributor; room to scale.";
     } else if (shareOfWinner <= 5.0) {
-      tdVerdict = "<strong>Realistic & Believable (0.75%–5.0% of target market):</strong> Achievable Year 1 share for an API 5L certified Indian supplier without triggering price wars.";
+      tdVerdict = "<strong>Realistic (0.75%–5.0% share):</strong> Achievable Year 1 target for an API 5L certified mill.";
     } else {
-      tdVerdict = "<strong>Aggressive (>5.0% of target market):</strong> High market-share capture; requires multi-distributor contracts and strict Section 232 / anti-dumping price discipline.";
+      tdVerdict = "<strong>Aggressive (&gt;5.0% share):</strong> Requires multi-distributor contracts and strict tariff pricing.";
     }
     document.getElementById("td-verdict").innerHTML = tdVerdict;
 
-    // 4. Unit Economics, Break-Even & Stress Test
     const vc = parseFloat(document.getElementById("in-vc").value) || 0;
     const fc = parseFloat(document.getElementById("in-fc").value) || 0;
     const unitMargin = price - vc;
     const baseContrib = totalVol * unitMargin;
     const baseProfit = baseContrib - fc;
     const beVol = unitMargin > 0 ? Math.ceil(fc / unitMargin) : Infinity;
-    const bePct = (beVol !== Infinity && totalVol > 0) ? ((beVol / totalVol) * 100).toFixed(1) + "% of Y1 plan" : "N/A";
+    const bePct = (beVol !== Infinity && totalVol > 0) ? ((beVol / totalVol) * 100).toFixed(1) + "% of Y1 volume" : "N/A";
 
     document.getElementById("be-callout").innerHTML = unitMargin > 0
-      ? `<strong>Contribution Margin: $${unitMargin.toLocaleString()}/MT</strong> (${((unitMargin/price)*100).toFixed(1)}%) · <strong>Break-Even = ${beVol.toLocaleString()} MT</strong> (${fmtUSD(beVol * price)} revenue, or ${bePct}).`
-      : `<strong class="val-red">Negative Unit Margin ($${unitMargin}/MT):</strong> Selling price is below variable cost; raise price or reduce unit cost.`;
+      ? `<strong>Contribution: $${unitMargin.toLocaleString()}/MT</strong> (${((unitMargin/price)*100).toFixed(1)}%) · <strong>Break-Even: ${beVol.toLocaleString()} MT</strong> (${fmtUSD(beVol * price)}).`
+      : `<strong class="val-red">Negative Margin ($${unitMargin}/MT):</strong> Price is below variable cost.`;
 
-    // Pessimistic 1: -10% price, +$35/MT freight
     const p1Vol = totalVol;
     const p1Price = price * 0.90;
     const p1Vc = vc + 35;
@@ -1086,7 +1070,6 @@
     const p1Contrib = p1Vol * p1Margin;
     const p1Profit = p1Contrib - fc;
 
-    // Pessimistic 2: -30% volume
     const p2Vol = Math.round(totalVol * 0.70);
     const p2Price = price;
     const p2Vc = vc;
@@ -1094,7 +1077,6 @@
     const p2Contrib = p2Vol * p2Margin;
     const p2Profit = p2Contrib - fc;
 
-    // Worst-Case Combined: -25% volume, -10% price, +$15/MT compliance
     const wcVol = Math.round(totalVol * 0.75);
     const wcPrice = price * 0.90;
     const wcVc = vc + 15;
@@ -1104,21 +1086,21 @@
 
     document.getElementById("stress-body").innerHTML = `
       <tr>
-        <td>Volume Sold (MT)</td>
+        <td>Volume (MT)</td>
         <td class="num">${totalVol.toLocaleString()}</td>
         <td class="num">${p1Vol.toLocaleString()}</td>
         <td class="num">${p2Vol.toLocaleString()}</td>
         <td class="num">${wcVol.toLocaleString()}</td>
       </tr>
       <tr>
-        <td>Selling Price ($/MT)</td>
+        <td>Price ($/MT)</td>
         <td class="num">$${Math.round(price).toLocaleString()}</td>
         <td class="num">$${Math.round(p1Price).toLocaleString()}</td>
         <td class="num">$${Math.round(p2Price).toLocaleString()}</td>
         <td class="num">$${Math.round(wcPrice).toLocaleString()}</td>
       </tr>
       <tr>
-        <td>Variable Cost ($/MT)</td>
+        <td>Var. Cost ($/MT)</td>
         <td class="num">$${Math.round(vc).toLocaleString()}</td>
         <td class="num">$${Math.round(p1Vc).toLocaleString()}</td>
         <td class="num">$${Math.round(p2Vc).toLocaleString()}</td>
@@ -1132,14 +1114,14 @@
         <td class="num">${fmtUSD(wcMargin)}</td>
       </tr>
       <tr>
-        <td>Total Contribution</td>
+        <td>Contribution</td>
         <td class="num">${fmtUSD(baseContrib)}</td>
         <td class="num">${fmtUSD(p1Contrib)}</td>
         <td class="num">${fmtUSD(p2Contrib)}</td>
         <td class="num">${fmtUSD(wcContrib)}</td>
       </tr>
       <tr>
-        <td>Less: Fixed Costs</td>
+        <td>Fixed Costs</td>
         <td class="num">-${fmtUSD(fc)}</td>
         <td class="num">-${fmtUSD(fc)}</td>
         <td class="num">-${fmtUSD(fc)}</td>
@@ -1154,7 +1136,6 @@
       </tr>
     `;
 
-    // Update Summary Panel
     document.getElementById("sum-volume").textContent = `${totalVol.toLocaleString()} MT`;
     document.getElementById("sum-mkt-share").textContent = `${shareOfWinner.toFixed(2)}% of ${winner.name} imports`;
     document.getElementById("sum-revenue").textContent = fmtUSD(revenue);
@@ -1174,7 +1155,6 @@
     worstEl.className = "kpi-val " + (worstVal < 0 ? "val-red" : "val-amber");
   }
 
-  // Initialize
   renderAccessTabs();
   renderAccessDetails();
   renderChecklist();
